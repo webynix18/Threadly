@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threadly</title>
+    <link rel="stylesheet" href="style.css">
+    <!--Google Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <!--Font Awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--Navbar-->
+    <nav class="navbar">
+        <h1>Threadly</h1>
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collection</a></p>
+            <p class="navbar-link"><a href="contect.html">Contact</a></p>
+        </div>
+        <div class="navbar-menu-toggle" onclick="shownavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+    <!--Side Navbar-->
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closenavbar()"><i class="fa-solid fa-xmark"></i></p>
+        <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collection</a></p>
+            <p class="side-navbar-link"><a href="contect.html">Contact</a></p>
+        </div>
+    </div>
+    <!--Product-->
+    <div class="product-section">
+        <form class="product-search">
+            <input type="text" id="search" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </form>
+        <div class="products" id="products">
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=building" alt="">                 
+                <p>Human</p>
+            </div>
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=1" alt="">                 
+                <p>Building</p>
+            </div>
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=2" alt="">                 
+                <p>Food</p>
+            </div>
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=3" alt="">                 
+                <p>Fruits</p>
+            </div>
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=4" alt="">                 
+                <p>Nature</p>
+            </div>
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=5" alt="">                 
+                <p>Architecture</p>
+            </div>
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=6" alt="">                 
+                <p>Animal</p>
+            </div>
+            <div class="products-box">
+                <img class="header-image" src="https://picsum.photos/300/300?building=7" alt="">                 
+                <p>Technology</p>
+            </div>
+        </div>
+        
+    </div>
+    <br>
+    <!--Footer-->
+        <div class="footer">
+            <div class="footer-container">
+                <div class="footer-box-1">
+                    <h2 class="heading-text">Threadly</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nobis consequuntur necessitatibus libero impedit laborum. Nostrum.</p>
+                    <div class="footer-icon-container">
+                        <i class="fa-brands fa-instagram" style="color: #ffffff;"></i>
+                        <i class="fa-brands fa-twitter" style="color: #ffffff;"></i>
+                        <i class="fa-brands fa-facebook" style="color: #ffffff;"></i>
+                    </div>
+                </div>
+            </div>
+            <p>@ 2024 Threadly.com</p>
+        </div>
+    <script src="collection.js"></script>
+</body>
+
+</html>
